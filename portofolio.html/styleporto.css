@@ -1,0 +1,174 @@
+/* --- 1. Configuration Globale et Police (Tâche 4) --- */
+body {
+  /* Tâche 4: Changer la police pour Roboto */
+  font-family: "Roboto", sans-serif;
+
+  /* Tâches créatives: pour un look plus doux */
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7f6; /* Un gris très clair au lieu du blanc pur */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Tâche créative: Un conteneur pour centrer notre contenu */
+.container {
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
+  padding: 0 20px;
+}
+
+/* --- 2. Barre de Navigation (Tâche 3) --- */
+.main-header {
+  background: #ffffff; /* Fond blanc pour le header */
+  border-bottom: 2px solid #007bff; /* Ligne d'accentuation bleue */
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Ombre légère */
+}
+
+.main-header .container {
+  /* Tâche créative: Utiliser Flexbox pour aligner le logo et la nav */
+  display: flex;
+  justify-content: space-between; /* Logo à gauche, nav à droite */
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  color: #007bff;
+  font-size: 24px;
+}
+
+.navbar ul {
+  margin: 0;
+  padding: 0;
+  list-style: none; /* Enlève les puces */
+}
+
+.navbar li {
+  /* Tâche 3: Rendre la barre de navigation "inline" */
+  display: inline;
+  padding: 0 15px; /* Espace entre les liens */
+}
+
+.navbar a {
+  color: #555; /* Liens en gris foncé */
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.3s ease; /* Effet de transition au survol */
+}
+
+.navbar a:hover {
+  color: #007bff; /* Le lien devient bleu au survol */
+}
+
+/* --- 3. Sections Principales (Tâche créative) --- */
+main .container {
+  padding-top: 30px;
+}
+
+/* Style "Carte" pour chaque section */
+.card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  padding: 25px 30px;
+  margin-bottom: 30px;
+}
+
+.card h2 {
+  color: #007bff;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+/* --- 4. Style des Médias, Tableau et Formulaire (Tâche créative) --- */
+
+/* Rendre la vidéo et l'audio responsive */
+iframe,
+video {
+  max-width: 100%;
+  border-radius: 8px;
+}
+audio {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Style du Tableau (Parcours) */
+table {
+  width: 100%;
+  border-collapse: collapse; /* Lignes plus nettes */
+  margin-top: 20px;
+}
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+table th {
+  background-color: #f9f9f9;
+}
+
+/* Style du Formulaire (Contact) */
+form div {
+  margin-bottom: 15px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  /* Assure que le padding n'augmente pas la largeur */
+  box-sizing: border-box;
+}
+
+form button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #0056b3; /* Bleu plus foncé au survol */
+}
+
+/* --- 5. Pied de Page (Footer) (Tâche créative) --- */
+.main-footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 30px 0;
+  margin-top: 20px;
+}
+.main-footer p {
+  margin: 5px 0;
+}
+.main-footer a {
+  color: #007bff;
+  text-decoration: none;
+}
+.main-footer a:hover {
+  text-decoration: underline;
+}

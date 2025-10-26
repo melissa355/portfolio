@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mon Portfolio</title>
+
+    <link rel="styleporto.css" href="styles.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header id="home" class="main-header">
+      <div class="container">
+        <h1 class="logo">Mon Portfolio Web</h1>
+        <nav class="navbar">
+          <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#about">À Propos</a></li>
+            <li><a href="#work">Projets</a></li>
+            <li><a href="#resume">Parcours</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section id="about" class="card">
+          <h2>À Propos (About)</h2>
+          <p>
+            Bienvenue sur mon portfolio. Je suis en train d'apprendre à
+            structurer le web avec HTML sémantique.
+          </p>
+          <p>Voici un peu d'inspiration pour ce portfolio :</p>
+
+          <article>
+            <h3>Ambiance Sonore : Vagues</h3>
+            <p>Écoutez le son relaxant des vagues.</p>
+            <audio controls loop>
+              <source
+                src="https://cdn.pixabay.com/audio/2022/08/04/audio_2bbe6ff63c.mp3"
+                type="audio/mpeg"
+              />
+              Votre navigateur ne supporte pas l'élément audio.
+            </audio>
+          </article>
+
+          <article>
+            <h3>Inspiration : Coucher de soleil à la plage</h3>
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/Eoo4HzILB-M"
+              title="Vidéo YouTube : Coucher de soleil plage"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            >
+            </iframe>
+          </article>
+        </section>
+
+        <section id="work" class="card">
+          <h2>Mes Projets (Work)</h2>
+          <p>Voici une liste des projets sur lesquels j'apprends :</p>
+          <ul>
+            <li><strong>Menu de Restaurant Algérien</strong></li>
+            <li><strong>Ce Portfolio</strong></li>
+            <li><strong>Page d'Atterrissage (Landing Page)</strong></li>
+          </ul>
+        </section>
+
+        <section id="resume" class="card">
+          <h2>Mon Parcours (Resume)</h2>
+          <p>Un aperçu de mes compétences en cours d'acquisition.</p>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Catégorie</th>
+                <th>Technologie</th>
+                <th>Niveau (Auto-évalué)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Structure</td>
+                <td>HTML5 Sémantique</td>
+                <td>Intermédiaire</td>
+              </tr>
+              <tr>
+                <td>Style</td>
+                <td>CSS3</td>
+                <td>Débutant</td>
+              </tr>
+              <tr>
+                <td>Outils</td>
+                <td>VS Code</td>
+                <td>Intermédiaire</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="contact" class="card">
+          <h2>Contactez-moi</h2>
+          <p>Une question ou une proposition ? Remplissez le formulaire.</p>
+
+          <form action="contact.php" method="POST">
+            <div>
+              <label for="name">Nom :</label>
+              <input type="text" id="name" name="user_name" required />
+            </div>
+            <div>
+              <label for="mail">Email :</label>
+              <input type="email" id="mail" name="user_email" required />
+            </div>
+            <div>
+              <label for="subject">Sujet :</label>
+              <input type="text" id="subject" name="user_subject" />
+            </div>
+            <div>
+              <label for="msg">Message :</label>
+              <textarea
+                id="msg"
+                name="user_message"
+                rows="6"
+                required
+              ></textarea>
+            </div>
+
+            <div class="button">
+              <button type="submit">Envoyer le message</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="main-footer">
+      <div class="container">
+        <p>&copy; 2025 Mon Portfolio. Créé avec HTML5 et CSS3.</p>
+        <p>
+          <a href="https_github_com" target="_blank">GitHub</a> |
+          <a href="https_linkedin_com" target="_blank">LinkedIn</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
